@@ -45,4 +45,5 @@ export const counterSlice = createSlice({
 
 export const { increment, decrement, incrementByAmount, reset } = counterSlice.actions;
 
-export default counterSlice.reducer;
+const { reducer } = counterSlice;
+export default reducer
