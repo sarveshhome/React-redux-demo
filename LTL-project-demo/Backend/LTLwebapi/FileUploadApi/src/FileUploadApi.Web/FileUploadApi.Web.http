@@ -1,0 +1,12 @@
+@host = https://localhost:5001
+
+### v1 — Upload a file
+POST {{host}}/api/v1/uploads
+Content-Type: multipart/form-data; boundary=----Boundary
+
+------Boundary
+Content-Disposition: form-data; name="file"; filename="test.pdf"
+Content-Type: application/pdf
+
+
+------Boundary--

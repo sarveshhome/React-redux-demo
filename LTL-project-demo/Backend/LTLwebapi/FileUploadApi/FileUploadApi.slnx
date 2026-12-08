@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FileUploadApi.Application/FileUploadApi.Application.csproj" />
+    <Project Path="src/FileUploadApi.Domain/FileUploadApi.Domain.csproj" />
+    <Project Path="src/FileUploadApi.Infrastructure/FileUploadApi.Infrastructure.csproj" />
+    <Project Path="src/FileUploadApi.Web/FileUploadApi.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FileUploadApi.UnitTests/FileUploadApi.UnitTests.csproj" />
+  </Folder>
+</Solution>
